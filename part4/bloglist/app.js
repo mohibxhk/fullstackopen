@@ -31,6 +31,10 @@ app.use('/api/blogs', blogsRouter)
 app.use('/api/users', usersRouter)
 app.use('/api/login', loginRouter)
 
+if (config.isTest) {
+  app.use('/api/testing', require('./controllers/testing'))
+}
+
 app.use(middleware.unknownEndpoint)
 app.use(middleware.errorHandler)
 
