@@ -6,3 +6,4 @@ My exercise solutions for the Full Stack Open course.
 - [Part 1](part1)
 - [Part 2](part2)
 - [Part 3](part3)
+- [Part 4](part4)

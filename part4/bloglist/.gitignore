@@ -1,0 +1,9 @@
+node_modules
+
+# Secrets stay on this computer
+.env
+.env.*
+!.env.example
+
+.DS_Store
+*.log
